@@ -9,7 +9,11 @@
     "published_date": "2026-12-01",
     "days_ago": 2,
     "collected_at": "2026-12-03T23:50:06+00:00",
-    "tags": ["收購", "AI", "產業生態"],
+    "tags": [
+      "收購",
+      "AI",
+      "產業生態"
+    ],
     "summary": "研究指出，遊戲公司仍是私人遊戲工作室最主要的買家：自 2023 年以來，發生的 171 起收購中有 103 起由發行商或遊戲集團完成，約占六成。買家多半希望補足遊戲作品、類型、地區市場或團隊能力。工作室收購在 2021 年以 132 起達高峰，2023 年後每年約 37 至 50 起；公開交易倍數的樣本中，工作室估值營收中位數約為 2.5 倍。",
     "score": 270
   },
@@ -23,7 +27,11 @@
     "published_date": "2026-12-03",
     "days_ago": 0,
     "collected_at": "2026-12-03T23:50:06+00:00",
-    "tags": ["裁員", "收購", "AI"],
+    "tags": [
+      "裁員",
+      "收購",
+      "AI"
+    ],
     "summary": "獨立工作室高度仰賴下一款作品成功，融資也難以保證；賣給大型企業雖可能換得資金，卻伴隨裁員、改變作品方向甚至關閉的風險。文章探討由多家獨立團隊組成的工作室聯盟，作為傳統收購或單打獨鬥以外的選項。聯盟可共享行政、營運與商務資源，同時保留各團隊創作自主，降低單一作品失利便危及整間公司的壓力。",
     "score": 257
   },
@@ -37,7 +45,11 @@
     "published_date": "2026-12-03",
     "days_ago": 0,
     "collected_at": "2026-12-03T23:50:06+00:00",
-    "tags": ["裁員", "AI", "產業生態"],
+    "tags": [
+      "裁員",
+      "AI",
+      "產業生態"
+    ],
     "summary": "Skydance 與華納兄弟合併後，外界預期將進行大規模組織重整，報導稱可能有數千個職位受到影響，旗下遊戲部門也恐難置身事外。華納兄弟遊戲先前在十月出售給 Paramount Skydance，以避免公司關閉；然而新東家的整併計畫反而帶來裁員疑慮。若資源與部門重新配置，遊戲開發團隊、專案時程及既有作品支援都可能受波及。",
     "score": 253
   },
@@ -51,7 +63,10 @@
     "published_date": "2026-11-28",
     "days_ago": 5,
     "collected_at": "2026-12-03T23:50:06+00:00",
-    "tags": ["裁員", "AI"],
+    "tags": [
+      "裁員",
+      "AI"
+    ],
     "summary": "《ArcheAge Chronicles》上市未能帶動預期營收，南韓開發商 XL Games 因收入不足陷入財務危機，甚至可能全面關閉。執行長 Choi Kwan-ho 已告知員工，公司將大幅重整，先徵求自願離職；若節省成本仍不足，將進一步強制裁員。這起事件凸顯大型作品上市失利對單一工作室的衝擊，也提醒開發團隊與外包合作夥伴留意專案付款、合約與工作室營運風險。",
     "score": 248
   },
@@ -65,7 +80,9 @@
     "published_date": "2026-11-29",
     "days_ago": 4,
     "collected_at": "2026-12-03T23:50:06+00:00",
-    "tags": ["裁員"],
+    "tags": [
+      "裁員"
+    ],
     "summary": "ProvenGamer 在 Instagram 彙整 XL Games 的裁員與可能關閉消息：工作室在《ArcheAge Chronicles》推出後僅數週便開始縮編，營運前景急轉直下。這則社群貼文與近期報導相互呼應，核心原因是作品表現不如預期、公司收入不足，管理層因此啟動重整並考慮自願離職及後續強制裁員。由於貼文資訊多為新聞轉載，細節應以公司公告及可靠媒體後續更新為準。",
     "score": 239
   },
@@ -79,8 +96,79 @@
     "published_date": "2026-12-03",
     "days_ago": 0,
     "collected_at": "2026-12-03T23:50:06+00:00",
-    "tags": ["裁員", "AI"],
+    "tags": [
+      "裁員",
+      "AI"
+    ],
     "summary": "ZeniMax Online Studios 宣布將關閉《The Elder Scrolls Online》（ESO）官方論壇。此舉發生在 Xbox 於七月大規模裁員數月後，令玩家擔心工作室持續縮減社群與營運支援。不過，工作室此前曾在 2025 年縮編後逐步改善遊戲內容，推出玩法改版、生活品質更新，並規劃新的季節制更新架構，希望維持 MMO 長期活力。論壇關閉是否代表資源再度收緊，仍需觀察官方後續說明。",
     "score": 238
+  },
+  {
+    "source": "youtube.com",
+    "region": "Global",
+    "title": "Activists KICKED Out Of The Gaming Industry 🤡 Warner Bros Games Lays Off HUNDREDS Of Developers",
+    "title_zh": "華納兄弟遊戲部門傳裁撤數百名開發者，影片指稱產業正經歷大規模重整",
+    "url": "https://www.youtube.com/watch?v=WC2NkLZ7vSg",
+    "image": "",
+    "published_date": "2026-12-04",
+    "days_ago": 0,
+    "collected_at": "2026-12-04T23:50:05+00:00",
+    "tags": [
+      "裁員",
+      "AI",
+      "產業生態"
+    ],
+    "summary": "這支評論影片聚焦娛樂產業近期的裁員、專案取消與工作室關閉，並稱華納兄弟遊戲部門也面臨人力縮減。影片進一步以聳動語氣談及 Skydance 可能在 2027 年裁減大量員工；但摘要未提供可核實的具體來源或公司正式說法，相關數字與預測宜審慎看待。對外包團隊而言，大型發行商重整可能帶來委案延後、取消及供應鏈需求轉變。",
+    "score": 256
+  },
+  {
+    "source": "gamedeveloper.com",
+    "region": "Global",
+    "title": "PlayerUnknown Productions files for bankruptcy",
+    "title_zh": "《絕地求生》創作者 Brendan Greene 創立的 PlayerUnknown Productions 申請破產",
+    "url": "https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy",
+    "image": "",
+    "published_date": "2026-12-04",
+    "days_ago": 0,
+    "collected_at": "2026-12-04T23:50:05+00:00",
+    "tags": [
+      "裁員",
+      "AI"
+    ],
+    "summary": "由《絕地求生》創作者 Brendan Greene 創立的獨立工作室 PlayerUnknown Productions，據報已向荷蘭政府申請破產，並疑似全面關閉。公司先前經歷裁員與重整，原計畫以 Preface、Prologue 到 Artemis 逐步打造大型虛擬世界；前兩作曾以早期體驗或測試形式推出，但 Greene 也曾坦言第三款作品缺乏成熟計畫。此案凸顯高企圖心的新創團隊在資金、管理與長期開發風險上的脆弱性。",
+    "score": 254
+  },
+  {
+    "source": "aaagameartstudio.com",
+    "region": "Global",
+    "title": "Outsourcing Game Art That Crafts Worlds Players Never Forget",
+    "title_zh": "打造令人難忘的遊戲世界：遊戲美術外包的工作範疇",
+    "url": "https://aaagameartstudio.com/blog/outsourcing-game-art",
+    "image": "",
+    "published_date": "2026-12-02",
+    "days_ago": 2,
+    "collected_at": "2026-12-04T23:50:05+00:00",
+    "tags": [
+      "AI"
+    ],
+    "summary": "文章介紹遊戲美術外包的常見範圍，包括角色與場景模型、動畫、材質、介面、概念設計及視覺特效等。開發商可將製作工作交由外部工作室或個人藝術家執行，同時保留整體創意方向與品質把關。對資源有限或需要彈性擴編的團隊而言，外包能補足專業技能、加速產能配置；合作成效則仰賴清楚的規格、溝通流程、版本管理與持續審核，否則容易增加整合成本。",
+    "score": 250
+  },
+  {
+    "source": "threads.com",
+    "region": "Global",
+    "title": "Over 55% of game industry pros believe generative AI hurts games when used to replace artists. Treat AI as a behind-the-scenes assistant for QA and prototyping, never a replacement for human creativity.",
+    "title_zh": "逾半遊戲從業者認為生成式 AI 若取代藝術家將傷害遊戲，宜作為輔助工具",
+    "url": "https://www.threads.com/@voidforge489/post/DgcOigkiGqG/over-of-game-industry-pros-believe-generative-ai-hurts-games-when-used-to",
+    "image": "",
+    "published_date": "2026-12-02",
+    "days_ago": 2,
+    "collected_at": "2026-12-04T23:50:05+00:00",
+    "tags": [
+      "AI",
+      "產業生態"
+    ],
+    "summary": "Threads 貼文聲稱，超過 55% 的遊戲產業從業者認為，生成式 AI 若被用來取代藝術家，會對遊戲品質與產業造成負面影響。貼文主張將 AI 定位為幕後輔助，例如協助品質保證、原型製作等工作，而非取代人類創意。原貼文未附上調查名稱、樣本數或研究連結，因此比例尚無法獨立核實；不過它反映出業界對生成工具應用邊界、工作保障及創作價值的持續討論。",
+    "score": 248
   }
 ]
